@@ -1,0 +1,16 @@
+# Ambiente virtual
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Arquivos locais gerados
+data/vendas.db
+*.png
+
+# VS Code
+.vscode/
